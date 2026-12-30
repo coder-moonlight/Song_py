@@ -116,6 +116,12 @@ The exported video will be saved as `ascii_video.mp4`.
 - Replace the 12 scene images with your own images, keeping the filenames.
 - Edit `lyrics.txt` to adjust scene timings and captions.
 - Experiment with the visual effects and scene transitions in the Python code.
+- 
+## 🖼️ Scene Images & Credits
+
+The visual scenes used in this project were generated with the help of AI and are included in the `scenes` folder.
+
+These images are part of the project's visual storytelling and are used to create the animated ASCII scenes.
 
 ## 💫 Project Note
 
